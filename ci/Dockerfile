@@ -17,7 +17,7 @@
 #              or `COPY --from=` in another Dockerfile.
 
 # Pinned by tag and digest; Dependabot (docker ecosystem) proposes bumps.
-FROM gradle:9.8.2-jdk21@sha256:37110d25b7a0f866d07f7e61968347b83d2e0fd01bd6ddf74c9ae2ff04000691 AS toolchain
+FROM gradle:9.9.2-jdk21@sha256:f8c4f7de6ec4f367cbf7fc46db08129ea6a6e9487995bb705c61fbc20f3bc545 AS toolchain
 
 ENV GRADLE_OPTS="-Dorg.gradle.welcome=never"
 WORKDIR /src
